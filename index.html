@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أحمد ❤️ ريماس | 2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Aref+Ruqaa:wght@700&display=swap');
+
+        :root { --p: #ff007f; --c: #00f2ff; --g: #ffca28; --bg: #0d0d0d; }
+
+        body {
+            margin: 0; background-color: var(--bg); color: #fff;
+            font-family: 'Cairo', sans-serif; overflow-x: hidden;
+            user-select: none; line-height: 1.8;
+        }
+
+        /* شاشة الدخول المعدلة باسمائكم */
+        #loader {
+            position: fixed; inset: 0; background: #000; z-index: 9999;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+        }
+        .loader-names { font-family: 'Aref Ruqaa'; color: #fff; font-size: clamp(2.5rem, 10vw, 4rem); text-shadow: 0 0 20px var(--p); margin-bottom: 10px; }
+        .loader-year { font-size: 1.5rem; color: var(--g); letter-spacing: 5px; font-weight: bold; }
+        
+        #entry-button {
+            display: none; padding: 15px 45px; background: transparent; border: 2px solid var(--c);
+            color: #fff; border-radius: 50px; cursor: pointer; font-weight: bold; margin-top: 30px;
+            box-shadow: 0 0 15px var(--c); transition: 0.3s;
+        }
+
+        .container { max-width: 500px; margin: 0 auto; padding: 20px; text-align: center; }
+        .year-header { font-size: 5.5rem; font-weight: 900; color: #fff; margin: 20px 0; text-shadow: 0 0 20px rgba(255,255,255,0.3); }
+        
+        .media-flex { display: flex; justify-content: center; align-items: center; gap: 15px; margin: 40px 0; }
+        
+        .photo-box {
+            width: 160px; height: 230px; border-radius: 20px; overflow: hidden;
+            border: 3px solid var(--border-color);
+            box-shadow: 0 0 20px var(--border-color);
+        }
+        .photo-box img, .photo-box video { width: 100%; height: 100%; object-fit: cover; }
+        
+        .heart-icon { font-size: 2.5rem; color: #ff0000; animation: pulse 1.5s infinite; }
+
+        .main-quote { font-size: 1.6rem; font-weight: 900; margin: 30px 0; color: #fff; }
+        .main-quote span { color: var(--p); text-decoration: underline; }
+
+        /* تنسيق كروت الكلام الكثيرة */
+        .msg-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-right: 4px solid var(--p);
+            border-radius: 15px; padding: 25px; margin-bottom: 30px; text-align: right;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .msg-card h4 { color: var(--g); margin: 0 0 12px 0; font-family: 'Aref Ruqaa'; font-size: 1.5rem; }
+        .msg-card p { font-size: 1rem; margin: 0; color: #e0e0e0; text-align: justify; line-height: 1.9; }
+
+        footer { margin-top: 60px; padding: 50px 20px; border-top: 1px solid #222; background: linear-gradient(to top, #1a000d, transparent); }
+        .footer-thanks { color: var(--g); font-family: 'Aref Ruqaa'; font-size: 1.4rem; margin-bottom: 15px; }
+        .footer-name { color: var(--c); font-weight: 900; font-size: 1.7rem; letter-spacing: 1px; }
+        .footer-team { font-family: 'Aref Ruqaa'; color: var(--g); font-size: 2.5rem; margin-top: 10px; }
+
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+    </style>
+</head>
+<body oncontextmenu="return false;">
+
+    <audio id="bgMusic" loop><source src="song.mp3" type="audio/mpeg"></audio>
+
+    <div id="loader">
+        <div class="loader-names">أحمد ❤️ ريماس</div>
+        <div class="loader-year">2026</div>
+        <button id="entry-button">دخول عالمنا الخاص ✨</button>
+    </div>
+
+    <div id="main-content" style="display:none">
+        <div class="container">
+            <h1 class="year-header">2026</h1>
+
+            <div class="media-flex">
+                <div class="photo-box" style="--border-color: var(--p);">
+                    <video id="remasVideo" loop muted playsinline><source src="remas.mp4" type="video/mp4"></video>
+                </div>
+                <div class="heart-icon">❤️</div>
+                <div class="photo-box" style="--border-color: var(--c);">
+                    <img src="ahmed.jpg">
+                </div>
+            </div>
+
+            <h2 class="main-quote">"بنتخانق كتير بس <span>ملناش غير بعض</span>" ❤️</h2>
+
+            <div class="msg-card">
+                <h4>بداية الحكاية.. 👑</h4>
+                <p>يا ريماس، واحنا بنخطو أول خطواتنا في 2026، حبيت أقولك إنك أجمل حاجة حصلت في عمري كله. وجودك جنبي مكنش مجرد صدفة، ده كان رزق من ربنا جالي في وقت كنت محتاج فيه الأمان. أنتِ مش بس حبيبتي، أنتِ بنتي وصاحبتي وكل أهلي. كل سنة وأنتِ منورة حياتي يا وش الخير.</p>
+            </div>
+
+            <div class="msg-card" style="border-right-color: var(--c);">
+                <h4>أنتِ سندي الحقيقي.. ✨</h4>
+                <p>أنا مش ندمان لحظة إني اخترتك، بالعكس أنا كل يوم بكتشف إن اختياري ليكي كان أعظم قرار خدته. لقيت فيكي الجدعنة اللي مفتقدها، والحنية اللي بتداوي أي جرح. أنتِ بتخافي عليا من الهوا الطاير، وبتقفي جنبي في أصعب لحظاتي قبل أحلاها. وجودك في ضهري بيخليني أقدر أواجه الدنيا كلها وأنا مطمن.</p>
+            </div>
+
+            <div class="msg-card">
+                <h4>وعد من القلب ليكي.. ❤️</h4>
+                <p>قسماً بالله مالي غيرك، وعمري ما هفرط فيكي أبداً. أنتِ بنوتي اللي تعبت عشان أوصل لقلبها، وفضلت أحاول لحد ما بقيتي ملكي. بوعدك في السنة الجديدة إني هكون ليكي الأمان اللي عمره ما يغيب، والضهر اللي يسندك مهما مالت الدنيا بيكي. دموعك غالية عليا، وضحكتك هي اللي بتديني طاقة أعيش.</p>
+            </div>
+
+            <div class="msg-card" style="border-right-color: var(--g);">
+                <h4>تفاصيلنا اللي بحبها.. 💍</h4>
+                <p>بحب خناقنا اللي دايماً بينتهي بكلمة بحبك، وبحب غيرتك عليا اللي بتعرفني قد إيه أنا غالي عندك. ميهمنيش أي حد في العالم طالما إيدك في إيدي. أنتِ "أكسجيني" اللي بتنفسه، والوحيدة اللي فاهماني من غير ما أتكلم. ربنا يباركلي فيكي ويخلينا لبعض العمر كله ونكبر سوا ونشوف أحلامنا بتتحقق قدامنا.</p>
+            </div>
+
+            <div class="msg-card">
+                <h4>ليكي يا ملكة قلبي.. ✨</h4>
+                <p>أنتِ النعمة اللي بشكر ربنا عليها في كل سجدة. مفيش كلام في القاموس يقدر يوصف ربع حبي ليكي. أنتِ عوضي عن كل تعب شوفتو، وجيتي عشان تعوضيني عن كل حاجة وحشة. كوني دايماً واثقة إن مكبديش حد غيرك، وإن قلبي مقفول عليكي بمفتاح ضاع في أعماق حبي ليكي.</p>
+            </div>
+
+            <div class="msg-card" style="border-right-color: var(--p);">
+                <h4>أيامنا الجاية.. 💌</h4>
+                <p>2026 مش مجرد سنة جديدة، دي صفحة جديدة في قصة حبنا اللي مبيخلصش. عايز نملى الصفحة دي حب وضحك ونجاح. عايزك تفضلي دايماً "ريماس" الطيبة، الحنينة، الجدعة اللي عرفتها. بحبك وهفضل أحبك لحد آخر نفس في صدري، وكل سنة وإحنا روح واحدة في جسدين.</p>
+            </div>
+
+            <footer>
+                <div class="footer-thanks">شكراً يا ماسه إنك كنتِ السبب في حكايتنا 👑</div>
+                <div style="font-size: 0.9rem; color: #888; margin-bottom: 5px;">مطور الموقع ابن اسكندرية</div>
+                <div class="footer-name">A7MED MAGDY</div>
+                <div class="footer-team">꧁ تيم بارو للابداع والتصميم ꧂</div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById('bgMusic');
+        const entryBtn = document.getElementById('entry-button');
+        const loader = document.getElementById('loader');
+        const main = document.getElementById('main-content');
+        const video = document.getElementById('remasVideo');
+
+        window.onload = () => {
+            const pass = prompt("رمز الدخول السري:");
+            if(btoa(pass) === "Mjg4MjAwOA==") {
+                entryBtn.style.display = "block";
+            } else {
+                alert("غلط يا ريماس!"); window.location.reload();
+            }
+        };
+
+        entryBtn.onclick = () => {
+            audio.play();
+            loader.style.transition = "1s";
+            loader.style.opacity = "0";
+            setTimeout(() => {
+                loader.style.display = "none";
+                main.style.display = "block";
+                video.play();
+            }, 1000);
+        };
+    </script>
+</body>
+</html>
